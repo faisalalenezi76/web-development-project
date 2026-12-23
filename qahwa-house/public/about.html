@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Qahwa House Cafe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-sm navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="logo">Qahwa House</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Menu</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="menu.html">Full Menu</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="menu.html?category=Hot Drinks">Hot Drinks</a></li>
+              <li><a class="dropdown-item" href="menu.html?category=Cold Drinks">Cold Drinks</a></li>
+              <li><a class="dropdown-item" href="menu.html?category=Desserts">Desserts</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reservation.html">Reservation</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="manage.html">Manage</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">About Qahwa House</h1>
+    <p class="page-subtitle">Good coffee, good people, since 2020</p>
+
+    <!-- ===== Our story: 2 columns ===== -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h2>Our Story</h2>
+        <p>Qahwa House started in 2020 as a small coffee corner in north Riyadh. The idea was simple: serve real Saudi coffee the way our families make it, next to the modern drinks that young people love.</p>
+        <p>Today we have a bigger place with indoor and outdoor seating, a full dessert counter and a team of friendly baristas. Students come to study, families come on the weekend, and friends meet here after work.</p>
+      </div>
+      <div class="col-md-6">
+        <img src="images/story.jpg" alt="Inside the cafe" class="story-img">
+      </div>
+    </div>
+
+    <!-- ===== Team cards with badges ===== -->
+    <h2 class="text-center mb-4">Meet Our Team</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card team-card">
+          <img src="images/team1.jpg" class="rounded-circle" alt="Khalid">
+          <div class="card-body">
+            <h4 class="card-title">Khalid</h4>
+            <span class="badge rounded-pill bg-dark">Head Barista</span>
+            <p class="card-text mt-2">Khalid has made coffee for 8 years and he is the one who roasts our beans.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card team-card">
+          <img src="images/team2.jpg" class="rounded-circle" alt="Noura">
+          <div class="card-body">
+            <h4 class="card-title">Noura</h4>
+            <span class="badge rounded-pill bg-danger">Pastry Chef</span>
+            <p class="card-text mt-2">Noura bakes all our desserts every morning, her kunafa is the most ordered item.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card team-card">
+          <img src="images/team3.jpg" class="rounded-circle" alt="Fahad">
+          <div class="card-body">
+            <h4 class="card-title">Fahad</h4>
+            <span class="badge rounded-pill bg-success">Manager</span>
+            <p class="card-text mt-2">Fahad takes care of the reservations and makes sure every guest is happy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Location ===== -->
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <h2>Find Us</h2>
+        <ul class="list-group">
+          <li class="list-group-item"><strong>Address:</strong> King Fahd Road, Al Olaya, Riyadh</li>
+          <li class="list-group-item"><strong>Phone:</strong> 011 000 0000</li>
+          <li class="list-group-item"><strong>Email:</strong> hello@qahwahouse.sa</li>
+          <li class="list-group-item"><strong>Parking:</strong> free parking behind the cafe</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <h2>Visit Us</h2>
+        <p>We are open every day of the week. You can check the opening hours and book a table on the reservation page.</p>
+        <a href="reservation.html" class="btn btn-coffee">Book a Table</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2026 Qahwa House Cafe &middot; Riyadh, Saudi Arabia</p>
+    <p><a href="reservation.html">Book a table</a> &middot; <a href="about.html">Find us</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

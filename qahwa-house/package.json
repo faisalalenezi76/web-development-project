@@ -1,0 +1,21 @@
+{
+  "name": "qahwa-house",
+  "version": "1.0.0",
+  "description": "IS311 course project - Qahwa House Cafe website",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "joi": "^17.13.3",
+    "mysql2": "^3.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

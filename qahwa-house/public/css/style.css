@@ -1,0 +1,192 @@
+/* =========================================
+   Qahwa House Cafe - main stylesheet
+   One external CSS file used by every page
+   ========================================= */
+
+/* ---------- General ---------- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f1e7; /* cream background */
+  color: #3b2a20;
+}
+
+h1, h2, h3, h4 {
+  color: #4b2e1e; /* coffee brown */
+}
+
+.page-title {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: #7a6052;
+  margin-bottom: 30px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #4b2e1e;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.navbar-brand img {
+  height: 40px;
+  margin-right: 8px;
+}
+
+/* ---------- Buttons (our own colour) ---------- */
+.btn-coffee {
+  background-color: #c8813b;
+  color: white;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #a8672a;
+  color: white;
+}
+
+/* ---------- Carousel ---------- */
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.carousel-caption h3 {
+  color: white;
+}
+
+/* ---------- Jumbotron (welcome box) ---------- */
+.jumbotron-box {
+  background-color: #4b2e1e;
+  color: #f8f1e7;
+  border-radius: 12px;
+  margin-top: 30px;
+  padding: 50px;
+}
+
+.jumbotron-box h1 {
+  color: #f8f1e7;
+}
+
+/* ---------- Cards with CSS animation ---------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feature-card {
+  animation-name: fadeUp;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+/* each card starts a little later than the one before */
+.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.delay-2 {
+  animation-delay: 0.6s;
+}
+
+.delay-3 {
+  animation-delay: 0.9s;
+}
+
+.feature-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ---------- Menu page ---------- */
+.nav-pills .nav-link {
+  color: #4b2e1e;
+  cursor: pointer;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #4b2e1e;
+}
+
+.menu-table th {
+  background-color: #4b2e1e;
+  color: white;
+}
+
+.price {
+  font-weight: bold;
+  color: #a8672a;
+}
+
+.pagination .page-link {
+  color: #4b2e1e;
+  cursor: pointer;
+}
+
+.pagination .active .page-link {
+  background-color: #4b2e1e;
+  border-color: #4b2e1e;
+  color: white;
+}
+
+/* ---------- Forms ---------- */
+.form-box {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.hours-table th {
+  background-color: #c8813b;
+  color: white;
+}
+
+/* ---------- About page ---------- */
+.story-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin: 20px auto 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #4b2e1e;
+  color: #f8f1e7;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer a {
+  color: #f0c08a;
+}

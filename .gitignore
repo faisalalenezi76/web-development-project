@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# environment / secrets
+.env
+
+# logs and OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# submission archives and stray files
+*.zip
+/package-lock.json
